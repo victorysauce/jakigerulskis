@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ══ PRIMARY META ══ -->
+<title>Fine Art Prints, Made to Order | Jaki Gerulskis</title>
+<meta name="description" content="Fine art prints by Jaki Gerulskis, made to order. Infrared, street, and travel photography from Lisbon, Morocco, and Paris. Enquire for sizes and pricing.">
+<link rel="canonical" href="https://jakigerulskis.com/shop/">
+
+<!-- ══ OPEN GRAPH ══ -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jaki Gerulskis">
+<meta property="og:url" content="https://jakigerulskis.com/shop/">
+<meta property="og:title" content="Fine Art Prints, Made to Order | Jaki Gerulskis">
+<meta property="og:description" content="Fine art prints by Jaki Gerulskis, made to order. Infrared, street, and travel photography from Lisbon, Morocco, and Paris. Enquire for sizes and pricing.">
+<meta property="og:image" content="https://jakigerulskis.com/images/Ourika_Valley.jpg">
+<meta property="og:image:alt" content="Infrared photograph of the Atlas Mountains above Ourika Valley, Morocco, with pink foliage and a deep teal sky">
+
+<!-- ══ TWITTER CARD ══ -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fine Art Prints, Made to Order | Jaki Gerulskis">
+<meta name="twitter:description" content="Fine art prints by Jaki Gerulskis, made to order. Infrared, street, and travel photography from Lisbon, Morocco, and Paris. Enquire for sizes and pricing.">
+<meta name="twitter:image" content="https://jakigerulskis.com/images/Ourika_Valley.jpg">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=DM+Sans:ital,wght@0,400;0,500;1,400&family=Source+Serif+4:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="/">Jaki Gerulskis</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/work/" id="nav-work">Work</a></li>
+    <li><a href="/about/" id="nav-about">About</a></li>
+    <li><a href="/shop/" class="active" aria-current="page" id="nav-shop">Shop</a></li>
+    <li><a href="/journal/" id="nav-blog">Journal</a></li>
+    <li><a href="/contact/" id="nav-contact">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu — outside nav to avoid backdrop-filter stacking context -->
+<div class="mobile-menu" id="mobile-menu">
+  <ul class="mobile-menu-links">
+    <li><a href="/work/">Work</a></li>
+    <li><a href="/about/">About</a></li>
+    <li><a href="/shop/">Shop</a></li>
+    <li><a href="/journal/">Journal</a></li>
+    <li><a href="/contact/">Contact</a></li>
+  </ul>
+</div>
+
+<main class="page active" id="shop">
+    <div class="page-header">
+      <h1>Shop</h1>
+      <p class="sub">Fine Art Prints · Made to Order</p>
+    </div>
+    <div class="shop-intro" style="margin-top: 32px;">
+      <p>All prints are made to order — no inventory, no rush. Get in touch with which image interests you and where you're located, and I'll come back with sizing options, paper specs, and a shipping quote.</p>
+    </div>
+
+    <div class="print-grid">
+      <div class="print-card">
+        <img class="print-img" src="/images/Ourika_Valley.jpg" alt="The Atlas Mountains recede in layers into the distance above Ourika Valley. Infrared turns the forested lower slopes hot pink; each successive ridge grows darker and more snowcapped, the tallest peaks almost entirely white against a deep teal sky." onclick="openLightbox('/images/Ourika_Valley.jpg', this.alt, 'Ourika Valley, Morocco, 2025')">
+        <div class="print-info">
+          <div class="print-title">Ourika Valley</div>
+          <div class="print-meta">Infrared series · Morocco, 2025</div>
+          <div class="print-price">POA <span>· enquire for pricing</span></div>
+          <button class="btn btn-outline" style="margin-top:12px; font-size:11px; padding:8px 16px;" onclick="document.getElementById('shop-form').scrollIntoView({behavior:'smooth'})">Enquire</button>
+        </div>
+      </div>
+      <div class="print-card">
+        <img class="print-img" src="/images/Golden_Lisbon.jpg" alt="Lisbon's golden light pours over the city in front of Igreja de Santa Maria Madalena de Lisboa. The angle of the sun keeps one side of the street in darkness while illuminating the other." onclick="openLightbox('/images/Golden_Lisbon.jpg', this.alt, 'Golden Lisbon, 2024')">
+        <div class="print-info">
+          <div class="print-title">Golden Lisbon</div>
+          <div class="print-meta">Street series · Lisbon, 2024</div>
+          <div class="print-price">POA <span>· enquire for pricing</span></div>
+          <button class="btn btn-outline" style="margin-top:12px; font-size:11px; padding:8px 16px;" onclick="document.getElementById('shop-form').scrollIntoView({behavior:'smooth'})">Enquire</button>
+        </div>
+      </div>
+      <div class="print-card">
+        <img class="print-img" src="/images/Lisbon_Tram_28.jpg" alt="Lisbon's most famous yellow tram rounds the bends on its way to Graça, making its way through bright yellow, blue, and pink buildings." onclick="openLightbox('/images/Lisbon_Tram_28.jpg', this.alt, 'Lisbon Tram 28, 2024')">
+        <div class="print-info">
+          <div class="print-title">Lisbon Tram 28</div>
+          <div class="print-meta">Street series · Lisbon, 2024</div>
+          <div class="print-price">POA <span>· enquire for pricing</span></div>
+          <button class="btn btn-outline" style="margin-top:12px; font-size:11px; padding:8px 16px;" onclick="document.getElementById('shop-form').scrollIntoView({behavior:'smooth'})">Enquire</button>
+        </div>
+      </div>
+      <div class="print-card">
+        <img class="print-img" src="/images/Misted_Tower.jpg" alt="The tip of the Eiffel Tower is covered by a rolling mist. Slightly obscured, the various wires and communication devices can still be seen protruding in every direction." onclick="openLightbox('/images/Misted_Tower.jpg', this.alt, 'Misted Tower, Paris, 2025')">
+        <div class="print-info">
+          <div class="print-title">Misted Tower</div>
+          <div class="print-meta">Postcards series · Paris, 2025</div>
+          <div class="print-price">POA <span>· enquire for pricing</span></div>
+          <button class="btn btn-outline" style="margin-top:12px; font-size:11px; padding:8px 16px;" onclick="document.getElementById('shop-form').scrollIntoView({behavior:'smooth'})">Enquire</button>
+        </div>
+      </div>
+    </div>
+
+    <form class="inquiry-form" id="shop-form" action="https://formspree.io/f/xqengyqe" method="POST">
+      <input type="hidden" name="_subject" value="Print Enquiry — Jaki Gerulskis">
+      <h3>Print Enquiry</h3>
+      <p class="form-sub">Tell me what you're interested in and where you are — I'll get back to you with options and a shipping quote.</p>
+      <div class="form-row">
+        <label>Your Name</label>
+        <input type="text" name="name" placeholder="Name" required>
+      </div>
+      <div class="form-row">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="email@example.com" required>
+      </div>
+      <div class="form-row">
+        <label>Which image?</label>
+        <input type="text" name="image" placeholder="Title or describe the image" required>
+      </div>
+      <div class="form-row">
+        <label>Your Country</label>
+        <input type="text" name="country" placeholder="For shipping estimate" required>
+      </div>
+      <div class="form-row">
+        <label>Anything else</label>
+        <textarea name="message" placeholder="Size preferences, questions, etc."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Send Enquiry</button>
+    </form>
+</main>
+
+<!-- FOOTER -->
+<footer style="flex-wrap: wrap;">
+  <div>
+    <div class="footer-logo">Jaki Gerulskis</div>
+    <div class="footer-copy" style="margin-top: 4px; font-family: 'Source Serif 4', serif; font-style: italic;">Photographer based in Lisbon</div>
+  </div>
+  <div class="footer-copy">© 2026 Jaki Gerulskis</div>
+  <div class="footer-links">
+    <a href="/work/">Work</a>
+    <a href="/contact/">Contact</a>
+    <a href="https://instagram.com/jakigerulskis" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">Close ✕</button>
+  <div class="lightbox-img">
+    <img id="lightbox-image" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </div>
+</div>
+
+<script src="/main.js"></script>
+</body>
+</html>

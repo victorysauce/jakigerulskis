@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ══ PRIMARY META ══ -->
+<title>Journal | Jaki Gerulskis</title>
+<meta name="description" content="Notes on photography, Lisbon, and the work from photographer Jaki Gerulskis.">
+<link rel="canonical" href="https://jakigerulskis.com/journal/">
+<meta name="robots" content="noindex, follow">
+
+<!-- ══ OPEN GRAPH ══ -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jaki Gerulskis">
+<meta property="og:url" content="https://jakigerulskis.com/journal/">
+<meta property="og:title" content="Journal | Jaki Gerulskis">
+<meta property="og:description" content="Notes on photography, Lisbon, and the work from photographer Jaki Gerulskis.">
+<meta property="og:image" content="https://jakigerulskis.com/images/Bubble_Stars.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Infrared street photography by Jaki Gerulskis — a woman crosses Praça do Comércio surrounded by floating bubbles, Lisbon">
+
+<!-- ══ TWITTER CARD ══ -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Journal | Jaki Gerulskis">
+<meta name="twitter:description" content="Notes on photography, Lisbon, and the work from photographer Jaki Gerulskis.">
+<meta name="twitter:image" content="https://jakigerulskis.com/images/Bubble_Stars.jpg">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=DM+Sans:ital,wght@0,400;0,500;1,400&family=Source+Serif+4:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="/">Jaki Gerulskis</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/work/" id="nav-work">Work</a></li>
+    <li><a href="/about/" id="nav-about">About</a></li>
+    <li><a href="/shop/" id="nav-shop">Shop</a></li>
+    <li><a href="/journal/" class="active" aria-current="page" id="nav-blog">Journal</a></li>
+    <li><a href="/contact/" id="nav-contact">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu — outside nav to avoid backdrop-filter stacking context -->
+<div class="mobile-menu" id="mobile-menu">
+  <ul class="mobile-menu-links">
+    <li><a href="/work/">Work</a></li>
+    <li><a href="/about/">About</a></li>
+    <li><a href="/shop/">Shop</a></li>
+    <li><a href="/journal/">Journal</a></li>
+    <li><a href="/contact/">Contact</a></li>
+  </ul>
+</div>
+
+<main class="page active" id="blog">
+  <div style="padding: 0 40px;">
+    <div class="page-header">
+      <h1>Journal</h1>
+      <p class="sub">Notes on photography, Lisbon, and the work</p>
+    </div>
+    <div class="blog-note" style="margin-top: 32px;">
+      Posts also go out as the newsletter. <a href="/#newsletter-strip" style="color: var(--teal);">Subscribe</a> to get them in your inbox.
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-date">May 2025</div>
+        <div class="blog-title">Why I Shoot Infrared in a City Built for Golden Hour</div>
+        <div class="blog-excerpt">[COMING SOON]</div>
+        <a class="blog-read-more" href="#">Read →</a>
+      </div>
+      <div class="blog-card">
+        <div class="blog-date">April 2025</div>
+        <div class="blog-title">LSPF 2025: What We're Building This Year</div>
+        <div class="blog-excerpt">[COMING SOON.]</div>
+        <a class="blog-read-more" href="#">Read →</a>
+      </div>
+      <div class="blog-card">
+        <div class="blog-date">March 2025</div>
+        <div class="blog-title">On Shooting Mouraria at 6am</div>
+        <div class="blog-excerpt">[COMING SOON.]</div>
+        <a class="blog-read-more" href="#">Read →</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer style="flex-wrap: wrap;">
+  <div>
+    <div class="footer-logo">Jaki Gerulskis</div>
+    <div class="footer-copy" style="margin-top: 4px; font-family: 'Source Serif 4', serif; font-style: italic;">Photographer based in Lisbon</div>
+  </div>
+  <div class="footer-copy">© 2026 Jaki Gerulskis</div>
+  <div class="footer-links">
+    <a href="/work/">Work</a>
+    <a href="/contact/">Contact</a>
+    <a href="https://instagram.com/jakigerulskis" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">Close ✕</button>
+  <div class="lightbox-img">
+    <img id="lightbox-image" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </div>
+</div>
+
+<script src="/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ══ PRIMARY META ══ -->
+<title>Get a Postcard | Jaki Gerulskis</title>
+<meta name="description" content="Sign up to receive a real printed postcard from Jaki Gerulskis, shot and mailed from whatever city he's in, the day he takes them.">
+<link rel="canonical" href="https://jakigerulskis.com/postcards/">
+
+<!-- ══ OPEN GRAPH ══ -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jaki Gerulskis">
+<meta property="og:url" content="https://jakigerulskis.com/postcards/">
+<meta property="og:title" content="Get a Postcard | Jaki Gerulskis">
+<meta property="og:description" content="Sign up to receive a real printed postcard from Jaki Gerulskis, shot and mailed from whatever city he's in, the day he takes them.">
+<meta property="og:image" content="https://jakigerulskis.com/images/Bubble_Stars.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Infrared street photography by Jaki Gerulskis — a woman crosses Praça do Comércio surrounded by floating bubbles, Lisbon">
+
+<!-- ══ TWITTER CARD ══ -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Get a Postcard | Jaki Gerulskis">
+<meta name="twitter:description" content="Sign up to receive a real printed postcard from Jaki Gerulskis, shot and mailed from whatever city he's in, the day he takes them.">
+<meta name="twitter:image" content="https://jakigerulskis.com/images/Bubble_Stars.jpg">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=DM+Sans:ital,wght@0,400;0,500;1,400&family=Source+Serif+4:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="/">Jaki Gerulskis</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/work/" id="nav-work">Work</a></li>
+    <li><a href="/about/" id="nav-about">About</a></li>
+    <li><a href="/shop/" id="nav-shop">Shop</a></li>
+    <li><a href="/journal/" id="nav-blog">Journal</a></li>
+    <li><a href="/contact/" id="nav-contact">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu — outside nav to avoid backdrop-filter stacking context -->
+<div class="mobile-menu" id="mobile-menu">
+  <ul class="mobile-menu-links">
+    <li><a href="/work/">Work</a></li>
+    <li><a href="/about/">About</a></li>
+    <li><a href="/shop/">Shop</a></li>
+    <li><a href="/journal/">Journal</a></li>
+    <li><a href="/contact/">Contact</a></li>
+  </ul>
+</div>
+
+<main class="page active" id="postcards-signup">
+  <div style="padding: 0 40px;">
+    <div class="page-header">
+      <h1>Get a Postcard</h1>
+      <p class="sub">Real Mail · From Wherever Jaki Is</p>
+    </div>
+    <div style="max-width: 640px; margin-top: 40px;">
+      <p style="font-size:15px; color:rgba(242,237,227,0.75); line-height:1.7; margin-bottom: 32px;">When Jaki travels he prints photos on postcard paper and mails them to people on his list — from the city he's in, the day he takes them. No algorithm. No screen. Just a photograph in your mailbox.</p>
+      <form class="inquiry-form" action="https://formspree.io/f/xnjrawng" method="POST" style="max-width:100%; margin:0;">
+        <input type="hidden" name="_subject" value="Postcard Signup — Jaki Gerulskis">
+        <div class="form-row">
+          <label>Your Name</label>
+          <input type="text" name="name" placeholder="Name" required>
+        </div>
+        <div class="form-row">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="email@example.com" required>
+        </div>
+        <div class="form-row">
+          <label>Address Line 1</label>
+          <input type="text" name="address1" placeholder="Street address" required>
+        </div>
+        <div class="form-row">
+          <label>Address Line 2 <span style="opacity:0.45;">optional</span></label>
+          <input type="text" name="address2" placeholder="Apartment, suite, floor, etc.">
+        </div>
+        <div class="form-row" style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+          <div>
+            <label>City</label>
+            <input type="text" name="city" placeholder="City" required>
+          </div>
+          <div>
+            <label>State / Province <span style="opacity:0.45;">if applicable</span></label>
+            <input type="text" name="state" placeholder="State or province">
+          </div>
+        </div>
+        <div class="form-row" style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+          <div>
+            <label>Postal / ZIP Code</label>
+            <input type="text" name="postal" placeholder="Postal code" required>
+          </div>
+          <div>
+            <label>Country</label>
+            <input type="text" name="country" placeholder="Country" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <label>Anything else <span style="opacity:0.45;">optional</span></label>
+          <textarea name="message" placeholder="Notes, preferred subjects, say hello..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Sign Me Up</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer style="flex-wrap: wrap;">
+  <div>
+    <div class="footer-logo">Jaki Gerulskis</div>
+    <div class="footer-copy" style="margin-top: 4px; font-family: 'Source Serif 4', serif; font-style: italic;">Photographer based in Lisbon</div>
+  </div>
+  <div class="footer-copy">© 2026 Jaki Gerulskis</div>
+  <div class="footer-links">
+    <a href="/work/">Work</a>
+    <a href="/contact/">Contact</a>
+    <a href="https://instagram.com/jakigerulskis" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">Close ✕</button>
+  <div class="lightbox-img">
+    <img id="lightbox-image" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </div>
+</div>
+
+<script src="/main.js"></script>
+</body>
+</html>

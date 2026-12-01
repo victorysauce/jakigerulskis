@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ══ PRIMARY META ══ -->
+<title>Portfolio — Infrared, Street &amp; Portrait | Jaki Gerulskis</title>
+<meta name="description" content="Infrared, street, and portrait photography by Jaki Gerulskis, shot in Lisbon, Italy, France, and Morocco.">
+<link rel="canonical" href="https://jakigerulskis.com/work/">
+
+<!-- ══ OPEN GRAPH ══ -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jaki Gerulskis">
+<meta property="og:url" content="https://jakigerulskis.com/work/">
+<meta property="og:title" content="Portfolio — Infrared, Street &amp; Portrait | Jaki Gerulskis">
+<meta property="og:description" content="Infrared, street, and portrait photography by Jaki Gerulskis, shot in Lisbon, Italy, France, and Morocco.">
+<meta property="og:image" content="https://jakigerulskis.com/images/Bubble_Stars.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Infrared street photography by Jaki Gerulskis — a woman crosses Praça do Comércio surrounded by floating bubbles, Lisbon">
+
+<!-- ══ TWITTER CARD ══ -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Portfolio — Infrared, Street &amp; Portrait | Jaki Gerulskis">
+<meta name="twitter:description" content="Infrared, street, and portrait photography by Jaki Gerulskis, shot in Lisbon, Italy, France, and Morocco.">
+<meta name="twitter:image" content="https://jakigerulskis.com/images/Bubble_Stars.jpg">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=DM+Sans:ital,wght@0,400;0,500;1,400&family=Source+Serif+4:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="/">Jaki Gerulskis</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/work/" class="active" aria-current="page" id="nav-work">Work</a></li>
+    <li><a href="/about/" id="nav-about">About</a></li>
+    <li><a href="/shop/" id="nav-shop">Shop</a></li>
+    <li><a href="/journal/" id="nav-blog">Journal</a></li>
+    <li><a href="/contact/" id="nav-contact">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu — outside nav to avoid backdrop-filter stacking context -->
+<div class="mobile-menu" id="mobile-menu">
+  <ul class="mobile-menu-links">
+    <li><a href="/work/">Work</a></li>
+    <li><a href="/about/">About</a></li>
+    <li><a href="/shop/">Shop</a></li>
+    <li><a href="/journal/">Journal</a></li>
+    <li><a href="/contact/">Contact</a></li>
+  </ul>
+</div>
+
+<main class="page active" id="work">
+  <div class="page-header">
+    <h1>Work</h1>
+  </div>
+  <div style="padding: 0 40px;">
+    <div class="series-filter" style="margin-top: 32px;">
+      <button class="filter-btn active">All</button>
+      <button class="filter-btn">Infrared</button>
+      <button class="filter-btn">Street</button>
+      <button class="filter-btn">Postcards</button>
+      <button class="filter-btn">Portrait</button>
+    </div>
+    <div class="gallery-masonry">
+      <div class="gallery-item" data-category="infrared" data-title="Bubble Stars, Lisbon, 2024" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Bubble_Stars.jpg" alt="A woman walks across Praça do Comércio while staring at bubbles floating by. Captured by an infrared sensitive camera that creates unnatural colors.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="infrared" data-title="Empty Protest, Lisbon, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Empty_Protest.jpg" alt="A group of protestors walk with empty signs and flags during a demonstration in Lisbon. The infrared camera cannot see the printed images, so they appear empty.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="infrared" data-title="Exhale, Lisbon, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Exhale.jpg" alt="An older man in Barreiro sits by the Tagus staring outward. The clouds behind him almost appear like he is breathing them out.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="infrared" data-title="Smokestack, Barreiro, Portugal, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Smokestack.jpg" alt="A large smokestack stands alone in Barreiro, Portugal against a sky darkened by infrared. A light flare normally hidden is easily visible in the infrared light.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="infrared" data-title="Empty Flag, Lisbon, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Empty_Flag.jpg" alt="A flag is waved against a cloudy sky in Lisbon. The infrared camera cannot see the image printed on the flag, so it appears empty.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="infrared" data-title="Arraiais Populares de Lisboa, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Arraiais_Populares_de_Lisboa.jpg" alt="A street has been taken over for a block party. People are getting ready for the festivities.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="portrait" data-title="Bohemian Portrait, Hotel Inglaterra Estoril, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Bohemian_Portrait.jpg" alt="A model is bathed in angled light showing the texture on his face, shirt, and necklace. The rest of the photo is covered in darkness.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="portrait" data-title="The Smoker, Jardim da Estrela, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/The_Smoker.jpg" alt="A model is smoking while bathed in shadow and light. The light and shadow gives definition to the smoke.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="portrait" data-title="Calvin Pose, Santa Joana Lisboa, 2024" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Calvin_Pose.jpg" alt="A model stands by an open gate. He poses shirtless wearing a jacket.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="portrait" data-title="Side Eye, Jardim da Estrela, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Side_Eye.jpg" alt="A model rests her hand on another model's back. She stares sideways towards the camera with sultry eyes.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="portrait" data-title="Dripping, Hotel Inglaterra Estoril, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Dripping.jpg" alt="A woman emerges from water. She is surrounded by darkness but highlighted in direct bright light.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="portrait" data-title="Green Door, Santa Joana Lisboa, 2024" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Green_Door.jpg" alt="A model walks through a green door on a side street in Lisbon. He looks to be checking to make sure no one is coming.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="portrait" data-title="The Rocker, Coliseu dos Recreios, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/The_Rocker.jpg" alt="Marco Túlio of the Brazilian pop rock band Jota Quest appears lost in the moment. Hair flung back while a spotlight shines directly on him.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="postcards" data-title="Bright Siena, Italy 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Bright_Siena.jpg" alt="Afternoon light shines brightly on the houses of Siena. While bright green grass and plants frame the bottom of the photo stark blue mixed with white clouds frame the top.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="postcards" data-title="Running in the Park, Firenze, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Running_in_the_Park.jpg" alt="A young boy is running down a path in the park. His shadow appears to be chasing another shadow.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="postcards" data-title="Misted Tower, Paris, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Misted_Tower.jpg" alt="The tip of the Eiffel Tower is covered by a rolling mist. Slightly obscured, the various wires and communication devices can still be seen protruding in every direction.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="postcards" data-title="Sunset in Siena, Italy 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Sunset_in_Siena.jpg" alt="Golden light shines from below a line of hills upwards into a grouping of clouds. The hills are covered in shadow while the light transitions upwards from golden orange into a pale blue.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="postcards" data-title="Firenze in Infrared, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Firenze_in_Infrared.jpg" alt="An infrared shot of the Arno River turns the scene into a duochrome cotton candy landscape. Birds fly over the river while pink flora and fauna are extra visible due to the infrared light spectrum.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="postcards" data-title="Blue Firenze, Italy 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Blue_Firenze.jpg" alt="Poised atop the Duomo in Firenze, a visitor looks out at a city bathed in blue hour light. Light orange, purples, and blues cover the scene both from natural light and artificial city light.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="postcards" data-title="Venezia Sunset, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Venezia_Sunset.jpg" alt="A woman looks out at the final golden light of a sunset. The sky is covered in clouds allowing the light to bounce off them and light up the water, giving the whole scene a look of being on fire.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="postcards" data-title="Alaska Rain, Ketchikan, 2022" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Alaska_Rain.jpg" alt="Between the viewer and the sun is an island covered in darkness. A raincloud pouring down on the island creates a gradient of grey above the island while allowing bright clouds to be seen behind the rain.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="postcards" data-title="Blue Siena, Italy 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Blue_Siena.jpg" alt="The hills that surround Siena are bathed in blue hour light. Four hills are covered by increasingly light hues of blue, purple, and haze.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="postcards" data-title="Milano Church Windows, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Milano_Church_Windows.jpg" alt="Churchgoers are obscured by old textured glass. Divided into six segments, the glass gives the people behind it an almost painterly look.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="postcards" data-title="Paper Bird, Milano, Italy, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Paper_Bird.jpg" alt="A paper flamingo is suspended above the viewer. Viewed from below, the paper that represents the clouds becomes a winding pattern and the wooden structure the installation is attached to can be seen.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="street" data-title="Morning Walk, Paris, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Morning_Walk.jpg" alt="A woman and her dog walk into the sunrise in Paris. Golden light pours onto the cobblestones while white clouds streak across the light blue sky.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="street" data-title="Park Bubbles, Paris, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Park_Bubbles.jpg" alt="A statue frames the scene where bubbles float around a crowd in the Jardin du Carrousel. A wing of the Louvre makes up the background.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="street" data-title="Carnival Man, Viareggio, Italy, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Carnival_Man.jpg" alt="A man stands alone in Viareggio waiting for Carnevale to begin in full. He is adorned in a shiny pink and gold cape like a superhero.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="street" data-title="Golden Lisbon, 2024" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Golden_Lisbon.jpg" alt="Lisbon's golden light pours over the city in front of Igreja de Santa Maria Madalena de Lisboa. The angle of the sun keeps one side of the street in darkness while illuminating the other.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="street" data-title="Take This, Lisbon, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Take_This.jpg" alt="A woman in red attempts to hand the photographer a cardboard object. She is holding red carnations in celebration of the 52nd anniversary of the Carnation Revolution in Portugal.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="street" data-title="Doll Vendors, Paris, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Doll_Vendors.jpg" alt="Opening weekend for the Christmas Market in Jardin des Tuileries. Two older vendors look on as people look at the dolls that fill their stall.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="street" data-title="The View, Lisbon, 2024" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/The_View.jpg" alt="Attendees of the 50th anniversary of the Carnation Revolution climb on top of the statue at Praça Marquês de Pombal. They are all crowding together to get a view of the crowds down below.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="street" data-title="Devilish Confetti, Viareggio, Italy, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Devilish_Confetti.jpg" alt="A woman in devil horns wielding a trident walks in Viareggio. She is surrounded by confetti but appears unfazed and disinterested.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="street" data-title="Lone Biker, Paris, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Lone_Biker.jpg" alt="A child in Paris rides his tiny bike in a local park. He is dwarfed by the stone columns and barren trees that line the path on his sides.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="infrared" data-title="The Fountain, Milan, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/The_Fountain.jpg" alt="The fountain of Piazza Castello shoots turquoise water in front of the clock tower of Castello Sforzesco, Milan. Infrared turns the sky and water a vivid teal while a lone tree glows hot pink to the right.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="infrared" data-title="Firenze in Infrared, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Firenze_in_Infrared.jpg" alt="Florence spreads across a wide valley viewed from a terraced garden above the city. Infrared renders the dense tree canopy hot pink and the sky a soft seafoam green, while the tiled rooftops and church domes of the city remain in natural tones below.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="infrared" data-title="Hillside Cotton Candy, Firenze, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Hillside_Cotton_Candy.jpg" alt="A Tuscan hillside studded with villas, towers, and cypress trees is shot in infrared. Foliage blooms pink across the slope while the sky turns seafoam green, making the stone buildings appear to float in a pastel landscape.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="infrared" data-title="Ourika Valley, Morocco, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Ourika_Valley.jpg" alt="The Atlas Mountains recede in layers into the distance above Ourika Valley. Infrared turns the forested lower slopes hot pink; each successive ridge grows darker and more snowcapped, the tallest peaks almost entirely white against a deep teal sky.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="infrared" data-title="Infrared Haze, Morocco, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Infrared_Haze.jpg" alt="A dense Moroccan hillside village sits in shadow while the Atlas Mountains behind it dissolve into a teal infrared haze. Pink foliage crowds the buildings on every side, and the haze blurs the mountain ridgeline into the sky.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="street" data-title="Picnic for One, New York City, 2023" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Picnic_for_One.jpg" alt="A small child sits alone at a picnic in New York City's Central Park. The city skyline can be seen in the background towering over the park and small girl.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      <div class="gallery-item" data-category="street" data-title="Cool Reflection, Paris, 2025" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/Cool_Reflection.jpg" alt="A woman tries a hat on at a market stall. We see her through the reflection of the mirror she is using to view herself.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="postcards-cta" id="postcards-cta" style="display:none;">
+    <div class="postcards-cta-text">
+      <h4>Get a Postcard</h4>
+      <p>When Jaki travels, he prints and mails real postcards to people who sign up. No algorithm. No screen. Just a photo in your mailbox.</p>
+    </div>
+    <a href="/postcards/" class="btn btn-primary">Sign Up</a>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer style="flex-wrap: wrap;">
+  <div>
+    <div class="footer-logo">Jaki Gerulskis</div>
+    <div class="footer-copy" style="margin-top: 4px; font-family: 'Source Serif 4', serif; font-style: italic;">Photographer based in Lisbon</div>
+  </div>
+  <div class="footer-copy">© 2026 Jaki Gerulskis</div>
+  <div class="footer-links">
+    <a href="/work/">Work</a>
+    <a href="/contact/">Contact</a>
+    <a href="https://instagram.com/jakigerulskis" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">Close ✕</button>
+  <div class="lightbox-img">
+    <img id="lightbox-image" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </div>
+</div>
+
+<script src="/main.js"></script>
+</body>
+</html>
