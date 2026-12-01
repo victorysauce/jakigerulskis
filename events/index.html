@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ══ PRIMARY META ══ -->
+<title>Event Photography in Lisbon &amp; Setúbal | Jaki Gerulskis</title>
+<meta name="description" content="Event photography by Jaki Gerulskis: music sessions, festivals, and community events in Lisbon, Setúbal, and across Portugal. Backed by 14 years of event production experience.">
+<link rel="canonical" href="https://jakigerulskis.com/events/">
+<!-- Remove the next line when the gallery has images and the page is ready to be indexed -->
+<meta name="robots" content="noindex, follow">
+
+<!-- ══ OPEN GRAPH ══ -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jaki Gerulskis">
+<meta property="og:url" content="https://jakigerulskis.com/events/">
+<meta property="og:title" content="Event Photography in Lisbon &amp; Setúbal | Jaki Gerulskis">
+<meta property="og:description" content="Event photography by Jaki Gerulskis: music sessions, festivals, and community events in Lisbon, Setúbal, and across Portugal. Backed by 14 years of event production experience.">
+<meta property="og:image" content="https://jakigerulskis.com/images/Bubble_Stars.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Infrared street photography by Jaki Gerulskis — a woman crosses Praça do Comércio surrounded by floating bubbles, Lisbon">
+
+<!-- ══ TWITTER CARD ══ -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Event Photography in Lisbon &amp; Setúbal | Jaki Gerulskis">
+<meta name="twitter:description" content="Event photography by Jaki Gerulskis: music sessions, festivals, and community events in Lisbon, Setúbal, and across Portugal. Backed by 14 years of event production experience.">
+<meta name="twitter:image" content="https://jakigerulskis.com/images/Bubble_Stars.jpg">
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=DM+Sans:ital,wght@0,400;0,500;1,400&family=Source+Serif+4:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="/">Jaki Gerulskis</a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/work/" id="nav-work">Work</a></li>
+    <li><a href="/about/" id="nav-about">About</a></li>
+    <li><a href="/shop/" id="nav-shop">Shop</a></li>
+    <li><a href="/journal/" id="nav-blog">Journal</a></li>
+    <li><a href="/contact/" id="nav-contact">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu — outside nav to avoid backdrop-filter stacking context -->
+<div class="mobile-menu" id="mobile-menu">
+  <ul class="mobile-menu-links">
+    <li><a href="/work/">Work</a></li>
+    <li><a href="/about/">About</a></li>
+    <li><a href="/shop/">Shop</a></li>
+    <li><a href="/journal/">Journal</a></li>
+    <li><a href="/contact/">Contact</a></li>
+  </ul>
+</div>
+
+<main class="page active" id="work"><!-- id="work" reuses the Work page layout styles -->
+  <div class="page-header">
+    <h1>Events<span class="sr-only"> — Event Photography in Lisbon and Setúbal by Jaki Gerulskis</span></h1>
+      <p style="max-width: 640px; margin-top: 24px; font-size: 16px; line-height: 1.7; color: rgba(242,237,227,0.8);">Event photography by Jaki Gerulskis, covering music sessions, festivals, and community events in Lisbon, Setúbal, and across Portugal. He brings 14 years of event production experience, across large concert venues and private and corporate events, to every assignment.</p>
+  </div>
+  <div style="padding: 0 40px;">
+    <div class="series-filter" style="margin-top: 32px;">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="no-jardim">No Jardim - Sunset Music Sessions Setúbal</button>
+      <button class="filter-btn" data-filter="lspf">Lisbon Street Photo Fest</button>
+      <button class="filter-btn" data-filter="ucfp">União da Comunidade Filipina em Portugal (UCFP)</button>
+    </div>
+    <div class="gallery-masonry">
+      <!-- ADD IMAGES HERE. Copy this block once per photo.
+           data-category must be one of: no-jardim, lspf, ucfp
+      <div class="gallery-item" data-category="no-jardim" data-title="Title, Venue, City, 2026" onclick="openLightbox(this.querySelector('img').src, this.querySelector('img').alt, this.dataset.title)">
+        <img src="/images/FILENAME.jpg" alt="Describe what is happening in the photo, the event, and the place.">
+        <div class="gallery-overlay"><span class="gallery-overlay-text">View</span></div>
+      </div>
+      -->
+    </div>
+    <div style="margin: 56px 0 24px; text-align: center;">
+      <a class="btn btn-primary" href="/contact/">Enquire About Event Coverage</a>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer style="flex-wrap: wrap;">
+  <div>
+    <div class="footer-logo">Jaki Gerulskis</div>
+    <div class="footer-copy" style="margin-top: 4px; font-family: 'Source Serif 4', serif; font-style: italic;">Photographer based in Lisbon</div>
+  </div>
+  <div class="footer-copy">© 2026 Jaki Gerulskis</div>
+  <div class="footer-links">
+    <a href="/work/">Work</a>
+    <a href="/contact/">Contact</a>
+    <a href="https://instagram.com/jakigerulskis" target="_blank">Instagram</a>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">Close ✕</button>
+  <div class="lightbox-img">
+    <img id="lightbox-image" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </div>
+</div>
+
+<script src="/main.js"></script>
+</body>
+</html>
