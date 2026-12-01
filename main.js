@@ -16,7 +16,7 @@ document.querySelectorAll('.filter-btn').forEach(function (btn) {
   btn.addEventListener('click', function () {
     document.querySelectorAll('.filter-btn').forEach(function (b) { b.classList.remove('active'); });
     btn.classList.add('active');
-    var cat = btn.textContent.trim().toLowerCase();
+        var cat = (btn.dataset.filter || btn.textContent).trim().toLowerCase();
     document.querySelectorAll('.gallery-item').forEach(function (item) {
       item.style.display = (cat === 'all' || item.dataset.category === cat) ? '' : 'none';
     });
