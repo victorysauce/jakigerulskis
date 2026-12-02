@@ -1080,12 +1080,10 @@
   /* ── SHOP: larger print images ── */
   .print-img { height: 480px; }
 
-  /* ── DESKTOP ONLY: centre narrow pages, give titles room below the nav ── */
+  /* ── DESKTOP ONLY: give titles room below the nav ── */
   @media (min-width: 769px) {
-    #about, #shop, #contact, #blog { margin-left: auto; margin-right: auto; }
-    #shop { max-width: 1200px; }
-    #contact { max-width: 1000px; }
     #work, #about, #shop, #contact, #blog, #postcards-signup { padding-top: 112px; }
+    #about > div { padding-left: 0 !important; padding-right: 0 !important; }
   }
   @media (max-width: 768px) {
     .print-img { height: 360px; }
