@@ -164,6 +164,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=DM+Sans:ital,wght@0,400;0,500;1,400&family=Source+Serif+4:ital@1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
+
 </head>
 <body>
 
@@ -196,30 +197,23 @@
 </div>
 
 <main class="page active" id="home">
- <h1 class="sr-only">Jaki Gerulskis — Portrait, Event and Street Photographer in Lisbon</h1>
+  <section class="home-intro">
+    <h1>Portrait, event and street photographer in Lisbon<span class="sr-only"> — Jaki Gerulskis</span></h1>
+    <div class="home-cta">
+      <a class="btn btn-primary" href="/contact/">Book a Session</a>
+      <a class="btn btn-outline" href="/work/">View Work</a>
+    </div>
+  </section>
 
   <div class="featured-strip">
-    <div class="work-grid">
-      <div class="work-thumb" onclick="openLightbox('/images/The_Fountain.jpg', 'The fountain of Piazza Castello shoots turquoise water in front of the clock tower of Castello Sforzesco, Milan. Infrared turns the sky and water a vivid teal while a lone tree glows hot pink to the right.', 'The Fountain, Milan, 2026')">
-        <img src="/images/The_Fountain.jpg" alt="The fountain of Piazza Castello shoots turquoise water in front of the clock tower of Castello Sforzesco, Milan. Infrared turns the sky and water a vivid teal while a lone tree glows hot pink to the right.">
-      </div>
-      <div class="work-thumb" onclick="openLightbox('/images/Cool_Reflection.jpg', 'A woman tries a hat on at a market stall. We see her through the reflection of the mirror she is using to view herself.', 'Cool Reflection, Paris, 2025')">
-        <img src="/images/Cool_Reflection.jpg" alt="A woman tries a hat on at a market stall. We see her through the reflection of the mirror she is using to view herself.">
-      </div>
-      <div class="work-thumb" onclick="openLightbox('/images/Blue_Firenze.jpg', 'Poised atop the Duomo in Firenze, a visitor looks out at a city bathed in blue hour light. Light orange, purples, and blues cover the scene both from natural light and artificial city light.', 'Blue Firenze, Italy 2026')">
-        <img src="/images/Blue_Firenze.jpg" alt="Poised atop the Duomo in Firenze, a visitor looks out at a city bathed in blue hour light. Light orange, purples, and blues cover the scene both from natural light and artificial city light.">
-      </div>
-      <div class="work-thumb" onclick="openLightbox('/images/Calvin_Pose.jpg', 'A model stands by an open gate. He poses shirtless wearing a jacket.', 'Calvin Pose, Santa Joana Lisboa, 2024')">
-        <img src="/images/Calvin_Pose.jpg" alt="A model stands by an open gate. He poses shirtless wearing a jacket.">
-      </div>
+    <div class="work-rows">
+      <div class="work-row"><div class="work-thumb" style="flex:0.667 1 0" onclick="openLightbox('/images/The_Fountain.jpg', 'The fountain of Piazza Castello shoots turquoise water in front of the clock tower of Castello Sforzesco, Milan. Infrared turns the sky and water a vivid teal while a lone tree glows hot pink to the right.', 'The Fountain, Milan, 2026')"><img src="/images/The_Fountain.jpg" alt="The fountain of Piazza Castello shoots turquoise water in front of the clock tower of Castello Sforzesco, Milan. Infrared turns the sky and water a vivid teal while a lone tree glows hot pink to the right."></div><div class="work-thumb" style="flex:1.5 1 0" onclick="openLightbox('/images/Cool_Reflection.jpg', 'A woman tries a hat on at a market stall. We see her through the reflection of the mirror she is using to view herself.', 'Cool Reflection, Paris, 2025')"><img src="/images/Cool_Reflection.jpg" alt="A woman tries a hat on at a market stall. We see her through the reflection of the mirror she is using to view herself."></div></div>
+      <div class="work-row"><div class="work-thumb" style="flex:1.5 1 0" onclick="openLightbox('/images/Blue_Firenze.jpg', 'Poised atop the Duomo in Firenze, a visitor looks out at a city bathed in blue hour light. Light orange, purples, and blues cover the scene both from natural light and artificial city light.', 'Blue Firenze, Italy 2026')"><img src="/images/Blue_Firenze.jpg" alt="Poised atop the Duomo in Firenze, a visitor looks out at a city bathed in blue hour light. Light orange, purples, and blues cover the scene both from natural light and artificial city light."></div><div class="work-thumb" style="flex:0.667 1 0" onclick="openLightbox('/images/Calvin_Pose.jpg', 'A model stands by an open gate. He poses shirtless wearing a jacket.', 'Calvin Pose, Santa Joana Lisboa, 2024')"><img src="/images/Calvin_Pose.jpg" alt="A model stands by an open gate. He poses shirtless wearing a jacket."></div></div>
     </div>
-    <div style="margin-top: 24px; text-align: center; margin-bottom: 32px;">
-      <a class="btn btn-primary" href="/work/">View All Work</a>
-          <div style="max-width: 640px; margin: 0 auto; padding: 0 20px 56px; text-align: center;">
-      <p style="font-size: 16px; line-height: 1.7; color: rgba(242,237,227,0.8);">Jaki Gerulskis is a photographer based in Lisbon, Portugal, working in portraits, events, street, and infrared photography. He brings 14 years of event production experience, across large concert venues and private and corporate events, to his photography.</p>
-      <p style="font-size: 16px; line-height: 1.7; color: rgba(242,237,227,0.8); margin-top: 16px;">He is co-founder and Vice President of Lisbon Street Photo Fest. Commissions and fine art prints are available. <a href="/contact/" style="color: var(--teal);">Get in touch</a> to discuss a project.</p>
-    </div>
-    </div>
+  </div>
+
+  <div class="home-about">
+    <p>He brings 14 years of event production experience, across large concert venues and private and corporate events, to his photography. He is co-founder and Vice President of Lisbon Street Photo Fest. Commissions and fine art prints are available. <a href="/contact/">Get in touch</a> to discuss a project.</p>
   </div>
 
   <div class="newsletter-strip" id="newsletter-strip">
