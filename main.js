@@ -41,8 +41,52 @@ function closeLightbox() {
 (function () {
   var box = document.getElementById('lightbox');
   if (!box) return;
+  var current = null;
+
+  // Remember which gallery item opened the lightbox
+  document.addEventListener('click', function (e) {
+    var item = e.target.closest && e.target.closest('.gallery-item');
+    if (item) current = item;
+  }, true);
+
+  // Previous / next buttons (added here so no page needs editing)
+  function addBtn(cls, label, text, dir) {
+    var b = document.createElement('button');
+    b.className = 'lightbox-nav ' + cls;
+    b.setAttribute('aria-label', label);
+    b.textContent = text;
+    b.addEventListener('click', function (e) { e.stopPropagation(); step(dir); });
+    box.appendChild(b);
+  }
+  addBtn('lightbox-prev', 'Previous photo', '‹', -1);
+  addBtn('lightbox-next', 'Next photo', '›', 1);
+
+  function step(dir) {
+    if (!current) return;
+    var items = Array.prototype.filter.call(document.querySelectorAll('.gallery-item'), function (el) {
+      return el.style.display !== 'none';
+    });
+    var i = items.indexOf(current);
+    if (i < 0 || items.length < 2) return;
+    items[(i + dir + items.length) % items.length].click();
+  }
+
   box.addEventListener('click', function (e) { if (e.target === box) closeLightbox(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLightbox(); });
+  document.addEventListener('keydown', function (e) {
+    if (!box.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    else if (e.key === 'ArrowRight') step(1);
+    else if (e.key === 'ArrowLeft') step(-1);
+  });
+
+  // Swipe on touch screens
+  var x0 = null;
+  box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1);
+  });
 })();
 
 // MailerLite — only loaded on pages that embed a signup form
