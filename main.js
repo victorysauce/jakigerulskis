@@ -45,7 +45,7 @@ function closeLightbox() {
 
   // Remember which gallery item opened the lightbox
   document.addEventListener('click', function (e) {
-    var item = e.target.closest && e.target.closest('.gallery-item');
+    var item = e.target.closest && e.target.closest('.gallery-item, .work-thumb');
     if (item) current = item;
   }, true);
 
@@ -63,7 +63,7 @@ function closeLightbox() {
 
   function step(dir) {
     if (!current) return;
-    var items = Array.prototype.filter.call(document.querySelectorAll('.gallery-item'), function (el) {
+    var items = Array.prototype.filter.call(document.querySelectorAll('.gallery-item, .work-thumb'), function (el) {
       return el.style.display !== 'none';
     });
     var i = items.indexOf(current);
