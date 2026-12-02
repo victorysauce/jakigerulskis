@@ -1119,3 +1119,13 @@
     .work-row .work-thumb img { height: auto; }
     .featured-strip { padding: 0; }
   }
+
+.services { margin: 72px 0 24px; padding-top: 40px; border-top: 1px solid rgba(242,237,227,0.12); }
+.services-title { font-family: var(--oswald); font-weight: 500; font-size: 26px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--cream); margin: 0 0 8px; }
+.services-intro { font-family: var(--dm); font-size: 15px; color: rgba(242,237,227,0.7); margin: 0 0 28px; }
+.service-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 32px; }
+.service-card { border: 1px solid rgba(14,196,176,0.35); padding: 24px; }
+.service-card h3 { font-family: var(--oswald); font-weight: 500; font-size: 17px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--teal); margin: 0 0 12px; }
+.service-card p { font-family: var(--dm); font-size: 15px; line-height: 1.55; color: rgba(242,237,227,0.85); margin: 0 0 10px; }
+.service-card .service-get { color: var(--cream); margin: 14px 0 0; padding-top: 14px; border-top: 1px solid rgba(242,237,227,0.12); }
+@media (max-width: 768px) { .service-cards { grid-template-columns: 1fr; } .services { margin-top: 48px; } }
