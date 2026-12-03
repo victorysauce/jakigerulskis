@@ -1129,3 +1129,9 @@
 .service-card p { font-family: var(--dm); font-size: 15px; line-height: 1.55; color: rgba(242,237,227,0.85); margin: 0 0 10px; }
 .service-card .service-get { color: var(--cream); margin: 14px 0 0; padding-top: 14px; border-top: 1px solid rgba(242,237,227,0.12); }
 @media (max-width: 768px) { .service-cards { grid-template-columns: 1fr; } .services { margin-top: 48px; } }
+
+/* Pink bar spacing + services padding on mobile */
+@media (max-width: 768px) {
+  #work > .page-header { padding-left: 16px !important; }
+  .services { padding-left: 20px; padding-right: 20px; }
+}

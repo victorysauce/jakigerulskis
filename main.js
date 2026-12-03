@@ -42,6 +42,7 @@ function closeLightbox() {
   var box = document.getElementById('lightbox');
   if (!box) return;
   var current = null;
+  var singleOnly = !!document.getElementById('shop'); // Shop: view one photo at a time, no prev/next
 
   // Remember which gallery item opened the lightbox
   document.addEventListener('click', function (e) {
@@ -58,11 +59,13 @@ function closeLightbox() {
     b.addEventListener('click', function (e) { e.stopPropagation(); step(dir); });
     box.appendChild(b);
   }
-  addBtn('lightbox-prev', 'Previous photo', '‹', -1);
-  addBtn('lightbox-next', 'Next photo', '›', 1);
+  if (!singleOnly) {
+    addBtn('lightbox-prev', 'Previous photo', '‹', -1);
+    addBtn('lightbox-next', 'Next photo', '›', 1);
+  }
 
   function step(dir) {
-    if (!current) return;
+    if (singleOnly || !current) return;
     var items = Array.prototype.filter.call(document.querySelectorAll('.gallery-item, .work-thumb'), function (el) {
       return el.style.display !== 'none';
     });
