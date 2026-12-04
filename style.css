@@ -1159,3 +1159,21 @@ html { scroll-behavior: smooth; }
 .jump-btn { font-family: var(--oswald); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 6px 16px; background: transparent; border: 1px solid var(--pink); color: var(--cream); text-decoration: none; transition: all 0.2s; display: inline-block; }
 .jump-btn:hover { background: var(--pink); color: var(--cream); }
 @media (min-width: 769px) { .series-filter .jump-btn { margin-left: auto; } .series-filter .jump-btn-left { margin-left: 0; } }
+
+/* process strip */
+.process { list-style: none; display: flex; margin: 0 0 28px; padding: 0; border: 1px solid rgba(242,237,227,0.12); }
+.process li { flex: 1; padding: 14px 16px; font-family: var(--oswald); font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cream); border-right: 1px solid rgba(242,237,227,0.12); display: flex; align-items: center; gap: 10px; }
+.process li:last-child { border-right: 0; }
+.process span { color: var(--pink); font-size: 18px; }
+@media (max-width: 700px) { .process { flex-direction: column; } .process li { border-right: 0; border-bottom: 1px solid rgba(242,237,227,0.12); } .process li:last-child { border-bottom: 0; } }
+
+/* privacy page */
+.legal { max-width: 760px; padding-bottom: 80px; }
+.legal h2 { font-family: var(--oswald); font-weight: 500; font-size: 20px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--teal); margin: 40px 0 12px; }
+.legal p, .legal li { font-family: var(--dm); font-size: 16px; line-height: 1.65; color: rgba(242,237,227,0.85); }
+.legal ul { padding-left: 20px; }
+.legal a { color: var(--teal); }
+#privacy { padding-top: 140px; }
+@media (max-width: 700px) { #privacy { padding-top: 110px; } }
+.legal ul { margin: 0 0 16px; }
+.legal p { margin: 0 0 14px; }
