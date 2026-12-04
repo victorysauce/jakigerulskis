@@ -1152,3 +1152,10 @@
   .faq { padding-left: 20px; padding-right: 20px; margin-top: 48px; }
   .form-pair { grid-template-columns: 1fr; gap: 0; }
 }
+
+/* Jump link to services + FAQ */
+html { scroll-behavior: smooth; }
+.services { scroll-margin-top: 96px; }
+.jump-btn { font-family: var(--oswald); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 6px 16px; background: transparent; border: 1px solid var(--pink); color: var(--cream); text-decoration: none; transition: all 0.2s; display: inline-block; }
+.jump-btn:hover { background: var(--pink); color: var(--cream); }
+@media (min-width: 769px) { .series-filter .jump-btn { margin-left: auto; } .series-filter .jump-btn-left { margin-left: 0; } }
