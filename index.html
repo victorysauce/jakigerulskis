@@ -106,6 +106,12 @@
       "url": "https://jakigerulskis.com/",
       "image": "https://jakigerulskis.com/images/Bubble_Stars.jpg",
       "email": "hello@victorysauce.com",
+      "telephone": "+351910424110",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "RNAAT",
+        "value": "748/2026"
+      },
       "founder": {
         "@id": "https://jakigerulskis.com/#person"
       },
@@ -114,10 +120,12 @@
         "addressLocality": "Lisbon",
         "addressCountry": "PT"
       },
-      "areaServed": {
-        "@type": "City",
-        "name": "Lisbon"
-      },
+      "areaServed": [
+        { "@type": "City", "name": "Lisbon" },
+        { "@type": "AdministrativeArea", "name": "Greater Lisbon" },
+        { "@type": "City", "name": "Setúbal" },
+        { "@type": "Country", "name": "Portugal" }
+      ],
       "sameAs": [
         "https://instagram.com/jakigerulskis",
         "https://instagram.com/victory_sauce",
@@ -144,6 +152,28 @@
             "areaServed": {
               "@type": "City",
               "name": "Lisbon"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Headshots and professional portraits",
+            "areaServed": {
+              "@type": "City",
+              "name": "Lisbon"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Corporate event photography",
+            "areaServed": {
+              "@type": "Country",
+              "name": "Portugal"
             }
           }
         },

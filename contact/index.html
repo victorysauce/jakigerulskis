@@ -75,6 +75,10 @@
           <span class="contact-link-label">Email</span>
           <span class="contact-link-value">hello@victorysauce.com</span>
         </a>
+        <a class="contact-link" href="https://wa.me/351910424110" target="_blank" rel="noopener">
+          <span class="contact-link-label">WhatsApp</span>
+          <span class="contact-link-value">+351 910 424 110</span>
+        </a>
         <a class="contact-link" href="https://instagram.com/jakigerulskis" target="_blank">
           <span class="contact-link-label">Instagram</span>
           <span class="contact-link-value">@jakigerulskis</span>
@@ -92,22 +96,52 @@
           <input type="email" name="email" placeholder="your@email.com" required>
         </div>
         <div class="form-row">
-          <label>Subject</label>
-          <select name="subject">
-            <option value="">Select a topic</option>
-            <option>Commission</option>
+          <label>What do you need?</label>
+          <select name="subject" required>
+            <option value="">Select one</option>
+            <option>Portrait session</option>
+            <option>Headshots</option>
+            <option>Event coverage</option>
+            <option>Corporate event</option>
             <option>Print enquiry</option>
-            <option>Workshop / event</option>
             <option>Press</option>
             <option>Collaboration</option>
             <option>Other</option>
           </select>
         </div>
+        <div class="form-pair">
+          <div class="form-row">
+            <label>Date (if known)</label>
+            <input type="text" name="date" placeholder="e.g. 14 February">
+          </div>
+          <div class="form-row">
+            <label>Location</label>
+            <input type="text" name="location" placeholder="City or venue">
+          </div>
+        </div>
+        <div class="form-pair">
+          <div class="form-row">
+            <label>Duration</label>
+            <input type="text" name="duration" placeholder="e.g. 2 hours, full day">
+          </div>
+          <div class="form-row">
+            <label>Budget range</label>
+            <select name="budget">
+              <option value="">Prefer to discuss</option>
+              <option>Under €300</option>
+              <option>€300 to €750</option>
+              <option>€750 to €1,500</option>
+              <option>€1,500 to €3,000</option>
+              <option>€3,000+</option>
+            </select>
+          </div>
+        </div>
         <div class="form-row">
           <label>Message</label>
-          <textarea name="message" placeholder="Tell me what you're thinking..." required></textarea>
+          <textarea name="message" placeholder="Tell me about the shoot or event" required></textarea>
         </div>
-        <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Send Enquiry</button>
+        <p class="form-note">No obligation. I usually reply within 24 hours.</p>
       </form>
     </div>
   </div>

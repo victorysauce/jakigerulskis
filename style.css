@@ -1135,3 +1135,20 @@
   #work > .page-header { padding-left: 16px !important; }
   .services { padding-left: 20px; padding-right: 20px; }
 }
+
+/* FAQ + enquiry form additions */
+.faq { margin: 56px 0 24px; padding-top: 40px; border-top: 1px solid rgba(242,237,227,0.12); }
+.faq-list { max-width: 860px; }
+.faq-item { border-bottom: 1px solid rgba(242,237,227,0.12); }
+.faq-item summary { cursor: pointer; list-style: none; padding: 18px 36px 18px 0; position: relative; font-family: var(--dm); font-size: 16px; color: var(--cream); }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); font-family: var(--oswald); font-size: 22px; color: var(--teal); }
+.faq-item[open] summary::after { content: "\2212"; }
+.faq-item summary:hover { color: var(--teal); }
+.faq-item p { padding: 0 !important; font-family: var(--dm); font-size: 15px; line-height: 1.6; color: rgba(242,237,227,0.8); margin: 0 0 18px; max-width: 720px; }
+.form-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-note { font-family: var(--dm); font-size: 13px; color: rgba(242,237,227,0.6); margin: 12px 0 0; text-align: center; }
+@media (max-width: 768px) {
+  .faq { padding-left: 20px; padding-right: 20px; margin-top: 48px; }
+  .form-pair { grid-template-columns: 1fr; gap: 0; }
+}
